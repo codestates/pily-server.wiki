@@ -2,4 +2,4 @@
 
 - [Team](https://github.com/codestates/im22project5-server/wiki/Team)
 
-  - [Team-Rules]
+  - [Team-Rules](https://github.com/codestates/im22project5-server/wiki/Team-Rules)
