@@ -7,7 +7,7 @@
 커밋 메시지 바디 부분에는 개발한 내용을 최대한 자세하게 서술하기. 단, 어떤 라이브러리의 어떤 함수를 어떤 부분에서 사용했다는 식의 불필요한 자세함은 지양
 ```
 예시.
-[Create] / feature: mypage component structuring
+[Create] / feature: mypage component
 - 마이페이지 컴포넌트 전체 틀 설계
 - 컴포넌트 UI를 styled-components로 CSS 처리
 - 마이페이지의 정보를 서버로부터 받아오는 비즈니스 로직 구현
