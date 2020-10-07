@@ -1,5 +1,5 @@
-- [Home](https://github.com/codestates/im22project5-server/wiki)
+- [**Home**](https://github.com/codestates/im22project5-server/wiki)
 
-- [Team]
+- **Team**
 
   - [Team-Rules](https://github.com/codestates/im22project5-server/wiki/Team-Rules)
