@@ -1,1 +1,1 @@
-Welcome to the im22project5-server wiki!
+5팀의 파이널 프로젝트를 기록하는 위키의 메인 페이지 입니다.
