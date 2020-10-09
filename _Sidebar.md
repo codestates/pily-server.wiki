@@ -5,7 +5,7 @@
   - [Team-Rules](https://github.com/codestates/im22project5-server/wiki/Team-Rules)
 
 - **기획**
-  - Requirements
+  - [Requirements](https://github.com/codestates/pily-server/wiki/Requirements)
   - Wireframe
   - Flow Chart
   - DB schema
