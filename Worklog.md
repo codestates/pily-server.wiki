@@ -89,7 +89,7 @@
 <summary>황대성</summary>
 <ul>
   <br>
-  <a href=https://github.com/pig-cola><img src=https://img.shields.io/badge/Github-"pig-cola"-181717?style=for-the-badge&logo=GitHub/></a>
+  <a href=https://github.com/pig-cola><img src=https://img.shields.io/badge/Github-cola-181717?style=for-the-badge&logo=GitHub/></a>
   <li>Position: Back End</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
