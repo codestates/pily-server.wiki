@@ -7,7 +7,7 @@
 <summary>강한결</summary>
 <ul>
 <br>
-<a href=https://github.com/hankyeolk><img src=https://img.shields.io/badge/Github-abcd-181717?style=for-the-badge&logo=GitHub/></a>
+<a href=https://github.com/hankyeolk><img src=https://img.shields.io/badge/Github-hankyeolk-181717?style=for-the-badge&logo=GitHub/></a>
   <li>Position: Front End</li>
   <li>Stack: </li>
   <li><span>Contributions</span>
