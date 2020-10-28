@@ -8,5 +8,5 @@
   - [Requirements](https://github.com/codestates/pily-server/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/pily-server/wiki/Framework)
   - [Flow Chart](https://github.com/codestates/pily-server/wiki/Flowchart)
-  - DB schema
-  - API
+  - [DB schema](https://github.com/codestates/pily-server/wiki/Schema)
+  - [API](https://github.com/codestates/pily-server/wiki/API)
