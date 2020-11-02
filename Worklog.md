@@ -36,7 +36,7 @@
 <br>
 <a href=https://github.com/Seow-dev><img src=https://img.shields.io/badge/Github-Seowdev-181717?style=for-the-badge&logo=GitHub/></a>
   <li>Position: Front End</li>
-  <li>Stack: </li>
+  <li>Stack: TypeScript, React Hooks, React-Quill, Styled-Component, Ant-Design, Multer </li>
   <li><span>Contributions</span>
     <ul>
       <li>
