@@ -94,13 +94,14 @@
 <br>
 <a href=https://github.com/jeff-KOR><img src=https://img.shields.io/badge/Github-JEFF--KOR-181717?style=for-the-badge&logo=GitHub/></a>
   <li>Position: Back End</li>
-  <li>Stack: </li>
+  <li>Stack: Typescript, node.js, express, aws</li>
   <li><span>Contributions</span>
     <ul>
       <li>
     <strong>Basic</strong>
     <ul>
-      <li>A</li>
+      <li>DB 스키마 설계</li>
+      <li>MVC 패턴 구조 작성</li>
       </li>
     </ul>
   </li>
@@ -108,9 +109,8 @@
       <li>
     <strong>Server Side</strong>
     <ul>
-      <li>A</li>
-      <li>B</li>
-      <li>C</li>
+      <li>Sequelize를 이용한 API 작성</li>
+      <li>로그인 유효성 검사 구현</li>
      </li>
     </ul>
 </ul>
