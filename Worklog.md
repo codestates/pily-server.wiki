@@ -66,26 +66,44 @@
 <ul>
 <br>
 <a href=https://github.com/Seow-dev><img src=https://img.shields.io/badge/Github-Seowdev-181717?style=for-the-badge&logo=GitHub/></a>
-  <li>Position: Front End</li>
-  <li>Stack: TypeScript, React Hooks, React-Quill, Styled-Component, Ant-Design, Multer </li>
-  <li><span>Contributions</span>
+* Position: Front End
+
+* Stack: **`Typescript`**,  **`React Hooks`**,  **`React-Quill`**,  **`Stlyed-Components`**,  **`Multer`**,  **`Ant-design`**
+
+* Contributions
     <ul>
-      <li>
-    <strong>Basic</strong>
-    <ul>
-      <li>A</li>
-      </li>
+      <details>
+      <summary> TypeScript </summary>
+         - Styled-Components의 Typed Props를 활용하여 CSS 조건부 처리 <br/>
+         - 타입스크립트 기반으로 리액트 컴포넌트 구성, 이벤트 핸들러 함수 타입 정의
+      </details>
+      <details>
+      <summary> React w/ Types </summary>
+
+        1. Modal
+         1-1. Login && SignUp Page
+           - useEffect를 통해 매 타이핑마다 유효성 검사를 통해 처리
+           - 빈 문자열에 대해서도 유효성 검사를 처리
+         1-2. Magazine Search Page
+           - 데이터를 쿼리 기반으로 서버에 요청 후 메인페이지에 렌더 처리
+         1-3. Preview
+           - 나의 피드와 메거진 작성 페이지에서 검색된 피드들에 대해 미리보기 구현
+         1-4. Floating Action Button (FAB)
+
+        2. 피드작성 페이지
+           - React-Quill Editor를 모듈화 처리하여 진행
+           - Multer를 통해 base64 기반인 Image URL를 콜백 받은 후 서버에 요청
+
+        3. Axios 기반 API 작성
+           - Search Magazine API
+           - Upload Image API
+           - Send Feed API
+           - User Nickname Validation API
+
+        4. Style On Components
+           - Styled-Components를 기반으로 반응형 디자인 반영
+           - Ant design 라이브러리를 이용하여 컴포넌트들을 커스텀화
     </ul>
-<ul>
-<li>
-    <strong>Client Side</strong>
-    <ul>
-      <li>A</li>
-      <li>B</li>
-      <li>C</li>
-    </ul>
-  </li>
-</ul>
 </details>
 <br>
 <details>
