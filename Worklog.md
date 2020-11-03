@@ -9,25 +9,56 @@
 <br>
 <a href=https://github.com/hankyeolk><img src=https://img.shields.io/badge/Github-hankyeolk-181717?style=for-the-badge&logo=GitHub/></a>
   <li>Position: Front End</li>
-  <li>Stack: </li>
+  <li>Stack: `Typescript`, `React`, `React Hook`, `kakao map api`, `Redux`, `Styled-Components`, `Antd`, `React-Spring`, `axios`</li>
   <li><span>Contributions</span>
-    <ul>
-      <li>
-    <strong>Basic</strong>
-    <ul>
-      <li>A</li>
-    </li>
-    </ul>
-<ul>
-<li>
-    <strong>Client Side</strong>
-    <ul>
-      <li>A</li>
-      <li>B</li>
-      <li>C</li>
-    </ul>
-  </li>
-</ul>
+  <ul>
+    <details>
+      <summary>TypeScript</summary>
+        - data, props, state 타입을 interface 파일로 구분하여 작업 진행 <br/>
+        - 타입스크립트 기반의 리액트 컴포넌트 구성 (tsx), 이벤트 핸들러 함수 타입 정의 <br/>
+        - styled-components의 typed props를 활용하여 CSS 조건부 처리 <br/>
+    </details>
+    <details>
+      <summary>React with Typescript</summary>
+
+      1. 메인페이지 <br/>
+      - styled-components로 매거진 목록 그리드 형태의 컴포넌트 구성 <br />
+      - 카드 슬라이드 그리드 구성 <br />
+      - useEffect hook, IIFE 함수로 메인페이지 랜더시 인증 정보 확인 <br/>
+
+      2. 마이페이지 <br/> 
+      - 유저 이미지 변경, 유저 닉네임 변경, 유저 닉네임 유효성 검증 처리 <br />
+      - 유저가 작성한 매거진, 피드, 좋아요, 구독 유저 목록 조회 그리드 컴포넌트 구성 <br />
+      - 탭 메뉴 이동에 따른 데이터 차별적으로 호출하는 hook 구축 <br />
+      
+      3. 피드 작성 페이지 <br />
+      - 페이지 전체 컴포넌트 설계 <br />
+      - 카카오 지도 api (map api)를 활용하여 위치 정보 검색, 저장, 위치 이름 커스텀 반영 <br />
+      - 별점 시스템 및 피드 발행 api 구축 <br />
+
+      4. 매거진 작성 페이지 <br />
+      - 페이지 전체 컴포넌트 설계 <br />
+      - react-spring 라이브러리를 이용해서 slide modal, preview modal에 대한 애니메이션 처리 <br />
+      - 유저가 작성한 피드를 불러오는 api  <br />
+      - 선택된 피드가 매거진 발행 컴포넌트에 반영되고 유저가 원하는 방법대로 정렬되는 그리드 시스템 구축 <br />
+      - 매거진 개별 컴포넌트 생성을 위한 유틸리티 함수 설계 (generateFeed)  <br />
+
+      5. 유저 인증 상태 관리 로직 <br />
+      - react-redux의  useSelector, useDispatch 훅을 이용한 리덕스 상태 dispatch <br/>
+      - 타입스크립트 기반의 리덕스 로직 구축 <br/>
+      - 로그인 및 사용자 인증이 필요한 페이지에 대한 확인 처리 <br/>
+
+      6. 서비스 전체에 대한 HTTP 요청 api 작업 및 검수 <br/>
+      - 클라이언트에서 서버로 요청되는 모든 api 담당 및 최종 테스트 진행  <br/>
+      - axios 라이브러리를 활용 <br/>
+
+      7. CSS  <br/>
+      - styled-components를 기반으로 서비스 전체에 반응형 디자인 반영 <br/>
+      - react-spring 라이브러리를 활용하여 애니메이션 효과 처리 <br/>
+      - ant design 라이브러리의 스타일링 컴포넌트 커스텀 활용 <br/>
+
+    </details>  
+  </ul> 
 </details>
 <br>
 <details>
