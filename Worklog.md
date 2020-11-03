@@ -94,7 +94,7 @@
 <br>
 <a href=https://github.com/jeff-KOR><img src=https://img.shields.io/badge/Github-JEFF--KOR-181717?style=for-the-badge&logo=GitHub/></a>
   <li>Position: Back End</li>
-  <li>Stack: Typescript, node.js, express, aws</li>
+  <li>Stack: Typescript, node.js, express</li>
   <li><span>Contributions</span>
     <ul>
       <li>
