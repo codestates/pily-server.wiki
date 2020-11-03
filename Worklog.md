@@ -69,7 +69,7 @@
 
 * Position: Front End
 
-* Stack: **`Typescript`**,  **`React Hooks`**,  **`React-Quill`**,  **`Stlyed-Components`**,  **`Multer`**,  **`Ant-design`**, **`Axios`**
+* Stack: **`Typescript`**,  **`React Hook`**,  **`React-Quill`**,  **`Stlyed-Components`**,  **`Multer`**,  **`Ant-design`**, **`Axios`**
 
 * Contributions
     <ul>
